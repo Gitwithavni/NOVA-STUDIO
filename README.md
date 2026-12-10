@@ -1,14 +1,13 @@
-# NOVA-STUDIO
-A creative digital agency landing page built using HTML5 and CSS3.
-NOVA Studio ✨
+
+#NOVA Studio ✨
 
 A creative digital agency landing page built using HTML5 and CSS3.
 
-🌐 About the Project
+#🌐 About the Project
 
 NOVA Studio is a modern and creative landing page concept designed to showcase digital services, website designs, and creative solutions for brands.
 
-🚀 Features
+#🚀 Features
 
 - Clean and modern landing page design
 - Navigation menu
@@ -16,26 +15,26 @@ NOVA Studio is a modern and creative landing page concept designed to showcase d
 - Creative image cards
 - Responsive-friendly layout
 
-🛠️ Technologies Used
+#🛠️ Technologies Used
 
 - HTML5
 - CSS3
 
-📂 Project Structure
+#📂 Project Structure
 
 NOVA-STUDIO/
 ├── index.html
 ├── style.css
 └── README.md
 
-🎯 Purpose
+#🎯 Purpose
 
 This project was created as part of my MERN Stack training to practice HTML structure, CSS styling, layouts, and webpage design.
 
-👩‍💻 Created By
+#👩‍💻 Created By
 
 Avni Rajak
 
 ---
 
-⭐ Thanks for visiting NOVA Studio!
+#⭐ Thanks for visiting NOVA Studio!
